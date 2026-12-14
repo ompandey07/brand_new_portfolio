@@ -1,7 +1,37 @@
 # robots.txt for omkumarpandey.com.np
 
-# Allow all search engines to crawl the site
 User-agent: *
+Allow: /
+
+# AI search & answer engines — explicitly welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckAssistBot
 Allow: /
 
 # Sitemap location
@@ -18,6 +48,3 @@ Allow: /*.jpg
 Allow: /*.png
 Allow: /*.gif
 Allow: /*.webp
-
-# Crawl-delay (optional - use if you want to slow down aggressive bots)
-# Crawl-delay: 1

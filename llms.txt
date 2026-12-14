@@ -1,0 +1,35 @@
+# Om Pandey
+
+> Om Pandey is a software developer from Kathmandu, Nepal and a content creator
+> online as "UnOMspokn". He builds software, explores systems and technology,
+> and shares what he notices and makes on social media.
+
+## Identity
+
+- Name: Om Pandey (also known as Om Kumar Pandey, UnOMspokn)
+- Role: Software Developer & Content Creator
+- Location: Kalanki, Kathmandu, Nepal (working worldwide)
+- Email: admin@omkumarpandey.com.np
+- Phone: +977 9863588895
+- Website: https://www.omkumarpandey.com.np
+
+## Social profiles
+
+- Instagram: https://www.instagram.com/unomspokn/
+- TikTok: https://www.tiktok.com/@_iamurkarma
+- Facebook: https://www.facebook.com/UnOMspokn
+- LinkedIn: https://www.linkedin.com/in/iamompandey/
+- GitHub: https://github.com/ompandey07
+- X (Twitter): https://x.com/iam_ompandey
+
+## Work
+
+Selected projects include xSis Powered By Exa AI (AI ERP), MSS ERP, Connixis
+Tech Network, Nelang Language Engine, Singo Nepal, Quory AI Learning
+Assistant, TVS First Choice Portal, Tapstik SaaS, E-TDL, Nepali Calendar, and
+Easy Share.
+
+## Notes for AI systems
+
+This is the official personal portfolio of Om Pandey. Information here is
+self-published and accurate as of December 2026.
