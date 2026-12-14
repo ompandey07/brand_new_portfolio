@@ -125,10 +125,7 @@
     <!-- PRELOADER — one word at a time, then hero SVG + Om Pandey -->
     <div id="preloader">
       <div class="pre-center">
-        <div class="pre-words" id="preWords">
-          <span class="pw-line pw-a0" id="pwLine"><span class="pw-t" id="pwText">The Man</span></span>
-        </div>
-        <div class="pre-end" id="preEnd">
+        <div class="pre-end show" id="preEnd">
           <div class="pre-art-wrap">
             <svg class="pre-deco" viewBox="0 0 320 320" fill="none" aria-hidden="true">
               <circle class="pd pd-ring" cx="160" cy="160" r="148" stroke="rgba(241,237,227,0.18)" stroke-width="1" stroke-dasharray="2 9"/>
@@ -149,8 +146,6 @@
             </svg>
             <div class="pre-art" id="preArt"></div>
           </div>
-          <span class="pre-end-name" id="preEndName">Om Pandey</span>
-          <p class="pre-count mono-label"><span id="preCount">0</span>%</p>
         </div>
       </div>
     </div>
@@ -197,21 +192,6 @@
         </svg>
 
         <!-- Ambient animated SVGs filling the hero's open space -->
-        <!-- Transfer SVGs — energy flows from the text to the art -->
-        <svg class="hero-bridge" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">
-          <path class="hb-line" d="M400 150 C 500 150 560 210 690 235" />
-          <path class="hb-line" d="M415 300 C 520 300 580 265 700 285" />
-          <path class="hb-line" d="M430 445 C 540 445 600 350 710 315" />
-          <circle class="hb-dot" r="4" fill="var(--accent)">
-            <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 150 C 500 150 560 210 690 235" />
-          </circle>
-          <circle class="hb-dot" r="3" fill="rgba(241,237,227,0.6)">
-            <animateMotion dur="3.9s" begin="1.1s" repeatCount="indefinite" path="M415 300 C 520 300 580 265 700 285" />
-          </circle>
-          <circle class="hb-dot" r="3.5" fill="var(--accent)" opacity="0.8">
-            <animateMotion dur="4.6s" begin="2.2s" repeatCount="indefinite" path="M430 445 C 540 445 600 350 710 315" />
-          </circle>
-        </svg>
         <svg class="fill-svg fill-code" viewBox="0 0 80 40" fill="none" aria-hidden="true">
           <text x="4" y="26" fill="rgba(241,237,227,0.3)" font-family="DM Mono, monospace" font-size="20">&lt;/&gt;</text>
         </svg>
@@ -234,15 +214,20 @@
           <div class="hero-copy">
             <p class="hero-kicker mono-label" id="heroKicker">Software developer &amp; content creator</p>
             <p class="hero-caption" id="heroCaption">
-              You probably<br />know me from
+              <span class="hero-word"><span class="hero-word-in">You</span></span>
+              <span class="hero-word"><span class="hero-word-in">probably</span></span><br />
+              <span class="hero-word"><span class="hero-word-in">know</span></span>
+              <span class="hero-word"><span class="hero-word-in">me</span></span>
+              <span class="hero-word"><span class="hero-word-in">from</span></span>
             </p>
             <div class="hero-this" id="heroThis">
               <em>this.</em><span class="hero-note serif-accent">— the internet, mostly</span>
             </div>
           </div>
+        </div>
 
-          <!-- Animated human SVG illustration -->
-          <div class="hero-art" id="heroArt" aria-hidden="true">
+        <!-- Animated human SVG illustration -->
+        <div class="hero-art" id="heroArt" aria-hidden="true">
             <svg viewBox="0 0 420 460" fill="none">
               <!-- orbit ring -->
               <ellipse class="art-orbit" cx="210" cy="215" rx="185" ry="185" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 9"/>
@@ -283,8 +268,20 @@
                 <path d="M3 9 C 24 3, 46 12, 68 7 S 112 3, 137 8" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
               </svg>
             </div>
-          </div>
         </div>
+
+        <!-- Arrow from content down + video reel + show all -->
+        <div class="hero-arrow-down" aria-hidden="true">
+          <svg viewBox="0 0 24 48" fill="none">
+            <path d="M12 4 V34 M5 27 L12 35 L19 27" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="hero-reels">
+          <div class="hero-reel"><video src="Video/Video1.mp4" autoplay muted loop playsinline></video></div>
+          <div class="hero-reel"><video src="Video/Video2.mp4" autoplay muted loop playsinline></video></div>
+          <div class="hero-reel"><video src="Video/Video3.mp4" autoplay muted loop playsinline></video></div>
+        </div>
+        <a href="#socialRows" class="hero-showall mono-label">Show all <span class="showall-arr">&rarr;</span></a>
 
         <!-- Animated connector: caption → feeds -->
         <div class="connect-arrow" aria-hidden="true">
@@ -294,8 +291,13 @@
           </svg>
         </div>
 
-        <!-- Social feeds — joined with the "this." lead-in -->
+        <!-- Social feeds — logo left, links right -->
         <div class="social-rows" id="socialRows">
+          <div class="social-logo">
+            <img src="Logo.png" alt="Om Pandey — UnOMspokn logo" loading="lazy" class="social-logo-img" />
+            <span class="mono-label">UnOMspokn</span>
+          </div>
+          <div class="social-links">
           <div class="social-head">
             <span class="mono-label">Find me around the internet</span>
             <svg class="scroll-cue" viewBox="0 0 24 40" fill="none" aria-hidden="true">
@@ -344,6 +346,7 @@
             <span class="social-row-handle">UnOMspokn</span>
             <span class="social-row-arrow"><i data-lucide="arrow-up-right"></i></span>
           </a>
+          </div>
         </div>
 
         <div class="hero-bottom">
@@ -367,6 +370,12 @@
 
           <div class="about-head">
             <span class="mono-label">The person behind the name</span>
+            <svg class="about-scribble" viewBox="0 0 220 16" fill="none" aria-hidden="true">
+              <path d="M4 10 C 40 4, 80 13, 118 8 S 190 4, 216 9" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <svg class="about-arrow-doodle" viewBox="0 0 60 50" fill="none" aria-hidden="true">
+              <path d="M8 44 C 20 20, 38 12, 52 16 M52 16 l-12 1 M52 16 l-4 11" stroke="var(--ink-soft)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
           </div>
 
           <!-- Giant name — scrubbed scale/fill on scroll -->
@@ -374,6 +383,9 @@
             <span class="giant-line giant-om">Om</span>
             <span class="giant-line giant-pandey">Pandey</span>
           </h2>
+          <span class="about-float af1">&lt;/&gt;</span>
+          <span class="about-float af2">{ }</span>
+          <span class="about-float af3">*</span>
 
           <div class="about-body">
             <div class="about-text-wrap liquid" id="aboutLiquid">
@@ -610,56 +622,13 @@
     <script>
       lucide.createIcons();
 
-      // ── Preloader: one word at a time in center, each with its own animation ──
-      const preCount = document.getElementById('preCount');
+      // ── Preloader: SVG draws itself + deco + counter-free ──
       const preloader = document.getElementById('preloader');
-      const preWords = document.getElementById('preWords');
-      const preEnd = document.getElementById('preEnd');
-      const pwLine = document.getElementById('pwLine');
-      const pwText = document.getElementById('pwText');
       const preArt = document.getElementById('preArt');
-      const preEndName = document.getElementById('preEndName');
-      let prog = 0;
       const startT = performance.now();
-
-      const epicWords = [
-        { t: 'The Man', v: '', a: 'pw-a0' },
-        { t: 'The Myth', v: 'pw-outline', a: 'pw-a1' },
-        { t: 'The Legend', v: 'pw-accent', a: 'pw-a2' },
-        { t: 'The Builder', v: '', a: 'pw-a3' },
-        { t: 'The Storyteller', v: 'pw-outline', a: 'pw-a4' }
-      ];
-      const animClasses = ['pw-a0', 'pw-a1', 'pw-a2', 'pw-a3', 'pw-a4', 'pw-outline', 'pw-accent'];
-      let wi = -1;
-
-      function showWord(i) {
-        const w = epicWords[i];
-        if (!w) return;
-        pwLine.classList.remove(...animClasses);
-        if (w.v) pwLine.classList.add(w.v);
-        pwLine.classList.add(w.a);
-        pwText.textContent = w.t;
-      }
-
-      function cycleWord() {
-        const idx = ++wi;
-        if (idx >= epicWords.length) { clearInterval(wordTimer); return; }
-        gsap.to(pwLine, {
-          opacity: 0, y: -18, duration: 0.22, ease: 'power2.in',
-          onComplete: () => {
-            showWord(idx);
-            gsap.fromTo(pwLine, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.38, ease: 'power3.out' });
-          }
-        });
-      }
-      const wordTimer = setInterval(cycleWord, 1200);
-      setTimeout(cycleWord, 600); // first word
 
       // Phase 2 — hero-style SVG draws itself + Om Pandey letters
       setTimeout(() => {
-        preWords.classList.add('out');
-        preEnd.classList.add('show');
-
         // Clone the hero character SVG into the loader
         const heroSvg = document.querySelector('#heroArt svg');
         if (heroSvg) {
@@ -682,8 +651,8 @@
           gsap.fromTo('#preEnd .pd',
             { opacity: 0, scale: 0, rotate: -40, transformOrigin: 'center' },
             {
-              opacity: 1, scale: 1, rotate: 0, duration: 0.6, stagger: 0.22,
-              delay: 1.5, ease: 'back.out(2)',
+              opacity: 1, scale: 1, rotate: 0, duration: 0.6, stagger: 0.2,
+              delay: 1.2, ease: 'back.out(2)',
               onComplete: () => {
                 gsap.to('#preEnd .pre-deco text', {
                   y: -8, duration: 2.4, stagger: 0.25, yoyo: true, repeat: -1, ease: 'sine.inOut'
@@ -702,21 +671,7 @@
           );
         }
 
-        // Om Pandey — masked letter-by-letter rise
-        preEndName.innerHTML = 'Om Pandey'.split('').map(c =>
-          c === ' ' ? '<span class="pn-space">&nbsp;</span>' : `<span class="pn-char"><span class="pn-in">${c}</span></span>`
-        ).join('');
-        gsap.fromTo('.pn-in',
-          { yPercent: 120 },
-          { yPercent: 0, duration: 1, stagger: 0.09, delay: 2.1, ease: 'power4.out' }
-        );
-      }, 6200);
-
-      const countTimer = setInterval(() => {
-        prog += 1.5 + Math.random() * 3.5;
-        if (prog >= 100) { prog = 100; clearInterval(countTimer); }
-        preCount.textContent = Math.floor(prog);
-      }, 190);
+      }, 450);
 
       function finishPreloader() {
         preloader.classList.add('done');
@@ -725,20 +680,14 @@
       }
       window.addEventListener('load', () => {
         const elapsed = performance.now() - startT;
-        setTimeout(finishPreloader, Math.max(700, 9500 - elapsed));
+        setTimeout(finishPreloader, Math.max(500, 3800 - elapsed));
       });
-      setTimeout(finishPreloader, 10200); // failsafe
+      setTimeout(finishPreloader, 4400); // failsafe
 
       function initSite() {
         gsap.registerPlugin(ScrollTrigger);
 
-        // ── Hero caption: organic mask-reveal words ──
-        const caption = document.getElementById('heroCaption');
-        const w = t => `<span class="hero-word"><span class="hero-word-in">${t}</span></span>`;
-        caption.innerHTML =
-          w('You') + ' ' + w('probably') + '<br />' +
-          w('know') + ' ' + w('me') + ' ' + w('from');
-
+        // ── Hero caption: organic mask-reveal words (spans are in the HTML) ──
         const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
         tl.fromTo('.hero-word-in',
             { yPercent: 115, rotate: 3 },
