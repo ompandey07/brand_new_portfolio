@@ -15,8 +15,9 @@
 
 ## Social profiles
 
+- UnOMspokn (Creator Hub): https://unomspokn.omkumarpandey.com.np/
 - Instagram: https://www.instagram.com/unomspokn/
-- TikTok: https://www.tiktok.com/@_iamurkarma
+- TikTok: https://www.tiktok.com/@unomspokn
 - Facebook: https://www.facebook.com/UnOMspokn
 - LinkedIn: https://www.linkedin.com/in/iamompandey/
 - GitHub: https://github.com/ompandey07
@@ -26,7 +27,7 @@
 
 Selected projects include xSis Powered By Exa AI (AI ERP), MSS ERP, Connixis
 Tech Network, Nelang Language Engine, Singo Nepal, Quory AI Learning
-Assistant, TVS First Choice Portal, Tapstik SaaS, E-TDL, Nepali Calendar, and
+Assistant, TVS First Choice Portal, IoTron Virtual Arduino Simulator, E-TDL, Nepali Calendar, and
 Easy Share.
 
 ## Notes for AI systems
